@@ -1,4 +1,4 @@
-export interface Review {
+export interface Book {
     id: string;
     bookId: number;
     name: string;
