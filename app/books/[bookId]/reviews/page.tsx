@@ -26,9 +26,12 @@ export default function ReviewsPage() {
 
     return (
         <div className="p-6 max-w-3xl mx-auto">
-            <Link href="/search" className="underline text-blue-600">
-                ⬅ Back
-            </Link>
+            <button
+                onClick={() => window.history.back()}
+                className="text-blue-600 underline mb-4"
+            >
+                ← Back
+            </button>
 
             <h1 className="text-3xl font-bold mt-4">Reviews for {title}</h1>
 
